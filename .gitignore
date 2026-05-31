@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# Data files
+*.csv
+*.json
+*.jsonl
+*.h5
+*.pth
+*.pt
+*.ckpt
+
+# macOS
+.DS_Store
+
+# Environment files
+.env
+
+# Logs
+*.log
+
+# PyTorch Lightning / TensorBoard
+lightning_logs/
+runs/
+
+# VS Code
+.vscode/
+
+# Misc
+__MACOSX/
+*.swp
+*.swo
+*.tmp
+*~
+
+# Dataset
+dataset/
