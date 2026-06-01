@@ -18,6 +18,8 @@ env/
 *.jsonl
 *.h5
 *.pth
+*.onnx
+*.onnx.data
 *.pt
 *.ckpt
 
