@@ -48,3 +48,7 @@ __MACOSX/
 
 # Dataset
 dataset/
+
+# mlflow
+mlflow.db
+mlartifacts
