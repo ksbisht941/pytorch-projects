@@ -1,0 +1,17 @@
+numpy
+pandas
+torch
+matplotlib
+opencv-python
+scikit-learn
+torchinfo
+torchview
+graphviz
+tensorboard
+hiddenlayer
+visualtorch
+rich
+loguru
+opendatasets
+mlflow
+pip

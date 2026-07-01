@@ -1,0 +1,39 @@
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# MLflow
+mlruns/
+*.db
+mlflow.db
+
+# Datasets
+dataset/
+*.csv
+*.zip
+
+# PyTorch and Models
+*.pth
+*.pt
+*.onnx
+
+# Images/Outputs
+network.png
+rice_classifier.png
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Jupyter
+.ipynb_checkpoints
+
+# OS
+.DS_Store
